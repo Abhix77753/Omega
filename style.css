@@ -1,0 +1,21 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:sans-serif; }
+body { background:#f0f0f0; color:#111; transition:0.3s all; }
+header { display:flex; justify-content:space-between; align-items:center; padding:10px 20px; background:#fff; box-shadow:0 2px 10px rgba(0,0,0,0.1);}
+.chatbot-ring { width:50px; height:50px; border-radius:50%; border:5px solid #ff00ff; animation: spin 3s linear infinite; cursor:pointer;}
+@keyframes spin { 0% {transform:rotate(0deg);} 100% {transform:rotate(360deg);} }
+main { display:flex; justify-content:center; align-items:center; height:80vh; gap:20px;}
+button { padding:10px 20px; border:none; border-radius:8px; cursor:pointer; background:linear-gradient(45deg,#ff00ff,#00ffff); color:#fff; transition:0.3s;}
+button:hover { transform:scale(1.05);}
+.hidden { display:none; }
+#chatScreen, #videoScreen { padding:10px; height:80vh; display:flex; flex-direction:column; gap:10px;}
+#chatWindow { flex:1; border:1px solid #ccc; padding:10px; overflow-y:auto; border-radius:10px; background:#fff;}
+#chatInput { padding:10px; width:100%; border-radius:8px; border:1px solid #ccc;}
+video { width:45%; border-radius:10px; background:#000;}
+#authModal, #settingsModal, #aiChatPopup { position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 20px rgba(0,0,0,0.2);}
+#aiChatPopup { width:300px; height:400px; display:flex; flex-direction:column; overflow:hidden; background:#111; color:#fff; z-index:999; }
+.popupHeader { display:flex; justify-content:space-between; align-items:center; padding:10px; background: linear-gradient(45deg,#ff00ff,#00ffff);}
+#aiChatWindow { flex:1; padding:10px; overflow-y:auto; background:#222;}
+#aiInput { padding:10px; border:none; border-top:1px solid #333; outline:none; width:calc(100% - 60px);}
+#aiSendBtn { padding:10px; width:50px; border:none; background:linear-gradient(45deg,#ff00ff,#00ffff); color:#fff; cursor:pointer;}
+@keyframes popupShow { from {opacity:0; transform: translateY(50px);} to {opacity:1; transform:translateY(0);} }
+.chatButtons, .authButtons { display:flex; gap:10px; margin-top:10px;}

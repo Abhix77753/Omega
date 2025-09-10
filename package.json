@@ -1,0 +1,13 @@
+{
+  "name": "my-omega",
+  "version": "1.0.0",
+  "description": "Omegle-like web app with AI Chatbot",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

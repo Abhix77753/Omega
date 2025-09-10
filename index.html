@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Omega</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="script.js" defer></script>
+</head>
+<body>
+<header>
+<div class="chatbot-ring" id="chatbotRing"></div>
+<h1 id="headerTitle">My Omega</h1>
+<span id="currentUsers">Users online: 0</span>
+<button id="settingsBtn">⚙️</button>
+</header>
+
+<main id="homeScreen">
+<button id="textBtn">Text Chat</button>
+<button id="videoBtn">Video Chat</button>
+</main>
+
+<section id="chatScreen" class="hidden">
+<div id="userInfo">
+<span id="userName">User Name</span> | 
+<span id="userCountry">India</span>
+</div>
+<div id="chatWindow"></div>
+<input type="text" id="chatInput" placeholder="Type a message...">
+<div class="chatButtons">
+<button id="sendBtn">Send</button>
+<button id="skipBtn">Skip</button>
+<button id="nextBtn">Next</button>
+</div>
+</section>
+
+<section id="videoScreen" class="hidden">
+<video id="localVideo" autoplay muted></video>
+<video id="remoteVideo" autoplay></video>
+<div class="chatButtons">
+<button id="startVideoBtn">Start</button>
+<button id="skipVideoBtn">Skip</button>
+</div>
+</section>
+
+<div id="authModal" class="hidden">
+<h2>Login / Signup</h2>
+<input type="text" id="authUserName" placeholder="User Name">
+<input type="text" id="authCountry" placeholder="Country">
+<input type="email" id="authEmail" placeholder="Email">
+<input type="password" id="authPassword" placeholder="Password">
+<div class="authButtons">
+<button id="signupBtn">Signup</button>
+<button id="loginBtn">Login</button>
+<button id="logoutBtn" class="hidden">Logout</button>
+</div>
+</div>
+
+<div id="settingsModal" class="hidden">
+<h2>Settings</h2>
+<label>Theme:</label>
+<button id="darkThemeBtn">Dark</button>
+<button id="lightThemeBtn">Light</button>
+<h3>Developer:</h3>
+<a href="https://instagram.com/abhilash" target="_blank">Instagram</a>
+<p>Contact: abhilashks3765@gmail.com</p>
+</div>
+
+<div id="aiChatPopup" class="hidden">
+<div class="popupHeader">
+<h3>My Omega AI</h3>
+<button id="closeAiPopup">✖</button>
+</div>
+<div id="aiChatWindow"></div>
+<input type="text" id="aiInput" placeholder="Ask me anything...">
+<button id="aiSendBtn">Send</button>
+</div>
+</body>
+</html>
